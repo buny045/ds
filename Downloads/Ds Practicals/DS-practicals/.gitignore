@@ -1,0 +1,13 @@
+*.class
+*.o
+*.out
+*.jar
+.DS_Store
+*.exe
+__pycache__/
+.vscode/
+.idea/
+.gradle/
+build/
+dist/
+node_modules/
